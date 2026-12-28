@@ -3,9 +3,9 @@ name = "irc-relay"
 requires-python = ">=3.12" # T408108
 dependencies = [
     "bottom (>=3.0.0,<4.0.0)",
-    "prometheus-client (>=0.26.0,<0.27.0)",
-    "fastapi (>=0.165.0,<0.166.0)",
-    "uvicorn (>=0.55.0,<0.56.0)",
+    "prometheus-client (>=0.27.0,<0.28.0)",
+    "fastapi (>=0.169.1,<0.170.0)",
+    "uvicorn (>=0.58.0,<0.59.0)",
 ]
 
 [tool.poetry.group.test.dependencies]
